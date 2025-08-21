@@ -13,6 +13,7 @@ Based on [Matlab code](https://github.com/PicoQuant/PicoQuant-Time-Tagged-File-F
 <br />
 <br />
 <br /> 
+Other software to read PTU format files:
 
 ***
   
