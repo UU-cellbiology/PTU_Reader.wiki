@@ -1,5 +1,5 @@
 ## 0.1.0 
-(2024.13) breaking
+(2024.11) breaking
 -  Fixed loading of the first line error. 
 - Performed mavenization of the whole project.
 
