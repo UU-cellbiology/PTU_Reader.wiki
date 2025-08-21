@@ -11,9 +11,7 @@ Based on [Matlab code](https://github.com/PicoQuant/PicoQuant-Time-Tagged-File-F
 * **[[How to use plugin]]**
 * **[[How to cite plugin?]]**
 <br />
-<br />
-<br /> 
-Other software to read PTU format files:
+Consider other open-source software to read/analyze PTU format files:
 
 ***
   
