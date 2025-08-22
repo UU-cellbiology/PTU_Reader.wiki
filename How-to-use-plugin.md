@@ -42,5 +42,8 @@ and run _Image->Stacks->Plot Z-axis profile_, for example:
 By double-clicking on the plot's Y axis, you can change it to a log scale (Log Y Axis) 
 and after activating "Live", inspect FLIM curves around the image.   
 
-![ezgif-815d1ee921decb](https://github.com/user-attachments/assets/8f710015-d55a-41e8-b619-c28e8f3e8bab)
+![ezgif-815d1ee921decb](https://github.com/user-attachments/assets/8f710015-d55a-41e8-b619-c28e8f3e8bab)  
+
+These curves (or, in general, data from the stack) can be used for FLIM curve fitting  
+in some other software.  
 
