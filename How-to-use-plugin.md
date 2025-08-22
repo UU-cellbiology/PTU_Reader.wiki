@@ -26,4 +26,22 @@ Depending on the binning/range options, these could be stacks or images.
 
 ## Lifetime raw stack   
 In this stack Z-axis corresponds to the "looped" laser repetition time. 
-Basically, the laser pulse starts at f
+The span of the whole Z-stack corresponds to the time interval between the laser pulses.  
+It is usually defined by the laser repetition frequency (20, 40 or 80 MHz, etc).  
+The time difference between two adjacent frames is equal to   
+the time resolution of the detector (stored in _MeasDesc_Resolution_ metadata field).   
+It is automatically written by the plugin into Z Voxel depth in nanoseconds (ns), see _Image_->_Properties..._  
+If you chose the "Output: Load Binned" option,   
+the time axis of the stack will reflect the binned frames of the acquisition.  
+The intensity of a pixel is equal to the number of photons that arrived  
+at the moment of the corresponding Z-frame.    
+To observe a FLIM decay curve of some image area, you can select an ROI   
+and run _Image->Stacks->Plot Z-axis profile_, for example:  
+<img width="893" height="381" alt="plot_profile" src="https://github.com/user-attachments/assets/6784bfc3-2136-47a7-b080-212c2a0af863" />  
+
+By double-clicking on the plot's Y axis, you can change it to a log scale   
+and after activating "Live", inspect FLIM curves.   
+
+
+In the plot you can click "Live" and change axis to
+
