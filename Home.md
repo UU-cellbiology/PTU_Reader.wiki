@@ -14,6 +14,8 @@ Based on the [code](https://github.com/PicoQuant/PicoQuant-Time-Tagged-File-Form
 * **[[Example data]]**
 <br />
 
+***
+
 This plugin is not working for you? The developer does not answer e-mail?    
 Then you can consider other open-source software to read/analyze PTU/TCSPC format files.   
 
