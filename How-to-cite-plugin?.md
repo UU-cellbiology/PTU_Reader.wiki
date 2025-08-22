@@ -4,7 +4,7 @@ Therefore, there are two ways to do it, depending on the journal policy:
 
 1) You can cite it by providing a direct link to the code, pointing out the version, like this:
 
-> "_data were extracted using PTU_Reader v.X.X.X plugin for ImageJ (https://github.com/UU-cellbiology/PTU_Reader)._"
+> "_lifetimes were extracted using PTU_Reader v.X.X.X plugin for ImageJ (https://github.com/UU-cellbiology/PTU_Reader)._"
 
 and specify the parameters used.
 
