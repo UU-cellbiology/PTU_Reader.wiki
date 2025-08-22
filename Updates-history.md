@@ -1,3 +1,11 @@
+## 0.2.0 
+(2025.08) breaking
+- reduced total reading times of the data segment from 3 (parameters/intensity/lifetimes) to just 2 (parameters/intensity + lifetime);
+- major code refactoring and cleaning up;
+- output of the lifetime in nanoseconds now. Added corresponding images metadata;
+- added estimation of IRF mean time and the plugin outputs "fast" lifetime (IRF corrected) rather than just average, similar to SymPhoTime and other software ;
+- wiki and docs update;
+
 ## 0.1.0 
 (2024.11) breaking
 -  Fixed loading of the first line error. 
