@@ -3,6 +3,7 @@
 1. Click _PTU_Reader_ line in ImageJ's Plugins menu.  
 2. In the "Open File" dialog, choose the file with (ptu/pt3) extension to load.
 3. The plugin will read the file header and provide you with the following options:
+<img width="407" height="460" alt="Load parameters dialog" src="https://github.com/user-attachments/assets/345ba202-7e40-4c0f-8aaf-bb4b1d86ce80" />
 
 4. The first two checkboxes specify the stacks output (see below).
 5. FLIM data is often acquired over multiple time frames (images).   
