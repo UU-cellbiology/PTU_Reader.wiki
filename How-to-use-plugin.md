@@ -39,9 +39,8 @@ To observe a FLIM decay curve of some image area, you can select an ROI
 and run _Image->Stacks->Plot Z-axis profile_, for example:  
 <img width="893" height="381" alt="plot_profile" src="https://github.com/user-attachments/assets/6784bfc3-2136-47a7-b080-212c2a0af863" />  
 
-By double-clicking on the plot's Y axis, you can change it to a log scale   
-and after activating "Live", inspect FLIM curves.   
+By double-clicking on the plot's Y axis, you can change it to a log scale (Log Y Axis) 
+and after activating "Live", inspect FLIM curves around the image.   
 
-
-In the plot you can click "Live" and change axis to
+![ezgif-815d1ee921decb](https://github.com/user-attachments/assets/8f710015-d55a-41e8-b619-c28e8f3e8bab)
 
