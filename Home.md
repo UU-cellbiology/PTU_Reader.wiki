@@ -4,7 +4,7 @@
 
 [ImageJ](https://imagej.nih.gov/ij/)/[FIJI](http://fiji.sc/) plugin reading PicoQuant ptu/pt3 FLIM TTTR image files.  
 
-Based on [Matlab code](https://github.com/PicoQuant/PicoQuant-Time-Tagged-File-Format-Demos/blob/master/PTU/Matlab/Read_PTU.m) format description from PicoQuant.   
+Based on the [code](https://github.com/PicoQuant/PicoQuant-Time-Tagged-File-Format-Demos) and format description provided by PicoQuant.   
 
 ### Main pages
 * **[[How to install plugin]]**
@@ -14,7 +14,8 @@ Based on [Matlab code](https://github.com/PicoQuant/PicoQuant-Time-Tagged-File-F
 * **[[Example data]]**
 <br />
 
-Consider other open-source software to read/analyze PTU/TSPCS format files.   
+This plugin is not working for you? The developer does not answer e-mail?    
+Then you can consider other open-source software to read/analyze PTU/TCSPC format files.   
 
 _ImageJ/FIJI:_  
 - [FLIMJ](https://imagej.net/plugins/flimj/) (and more broadly [FLIMLib](https://flimlib.github.io/))  
