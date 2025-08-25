@@ -4,7 +4,7 @@
 > IRF(t=0) is estimated differently in different software (by this plugin, SymPhoTime, Leica, Zeiss),  
 > therefore fast lifetimes can be a little bit different, up to some constant additive factor (usually small).
 
-Usually, the main goal of FLIM is to characterize lifetime decay curves.  
+The main goal of FLIM is to characterize lifetime decay curves.  
 This is best achieved by curve fitting and extracting the relevant parameters.   
 However, curve fitting is relatively complex and requires the choice of a model and parameters.   
 So at some point (I think) in the PicoQuant SymPhoTime software appeared so-called "fast lifetime"  
