@@ -45,5 +45,6 @@ and after activating "Live", inspect FLIM curves around the image.
 ![ezgif-815d1ee921decb](https://github.com/user-attachments/assets/8f710015-d55a-41e8-b619-c28e8f3e8bab)  
 
 These curves (or, in general, data from the stack) can be used for FLIM curve fitting  
-in some other software.  
+in some other software.    
+Or the full stack can be directly explored and analyzed in [FLIMJ](https://imagej.net/plugins/flimj/). 
 
