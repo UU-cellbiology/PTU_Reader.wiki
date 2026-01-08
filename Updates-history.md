@@ -1,3 +1,9 @@
+## 0.2.1 
+(2026.01)
+- added check for the measurements submode (only image supported);
+- fixed some record types logic;
+- scijava pom version bump to 42.0.0.
+
 ## 0.2.0 
 (2025.08) breaking
 - reduced total reading times of the data segment from 3 (parameters/intensity/lifetimes) to just 2 (parameters/intensity + lifetime);
