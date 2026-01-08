@@ -1,0 +1,2 @@
+An example PTU file from SymPhoTime is located [here](https://github.com/UU-cellbiology/PTU_Reader/tree/master/example_data).   
+You can use it to check that the plugin works correctly on the verified data.   
