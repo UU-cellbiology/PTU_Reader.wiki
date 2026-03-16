@@ -1,3 +1,8 @@
+## 0.2.2.
+(2026.03)
+
+- added support (+dialog) for bidirectional scanning (per frame and per line), thanks to Sylvia Desissaire feedback.
+
 ## 0.2.1 
 (2026.01)
 - added check for the measurements submode (only image supported);
